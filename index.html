@@ -1,10 +1,319 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My App Website</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DinoRex Studio — Android apps &amp; casual games</title>
+  <meta name="description" content="DinoRex Studio is an independent Android developer from Vietnam, making Smart Clean, Party Games, Focus Meow, HoroscopeZ and DetectRemote.">
+  <meta property="og:title" content="DinoRex Studio — Android apps & casual games">
+  <meta property="og:description" content="Practical tools and playful games for Android, made by an independent developer from Vietnam.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f1222">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦖</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f1222;
+      --bg-2: #161a30;
+      --card: #1b2040;
+      --line: rgba(255,255,255,.08);
+      --text: #eef0ff;
+      --muted: #a3a8c7;
+      --brand: #7c6cff;
+      --brand-2: #2fd3a5;
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+
+    /* Nav */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(14px);
+      background: rgba(15,18,34,.72);
+      border-bottom: 1px solid var(--line);
+    }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.1rem; }
+    .logo-mark {
+      width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--brand), var(--brand-2)); font-size: 1.25rem;
+    }
+    .nav-links { display: flex; gap: 28px; color: var(--muted); font-weight: 500; font-size: .95rem; }
+    .nav-links a:hover { color: var(--text); }
+
+    /* Hero */
+    .hero { position: relative; padding: 96px 0 80px; overflow: hidden; }
+    .hero::before, .hero::after {
+      content: ""; position: absolute; border-radius: 50%; filter: blur(90px); opacity: .45; z-index: -1;
+    }
+    .hero::before { width: 460px; height: 460px; background: var(--brand); top: -140px; right: -80px; }
+    .hero::after { width: 360px; height: 360px; background: var(--brand-2); bottom: -160px; left: -100px; opacity: .25; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      background: rgba(124,108,255,.14); border: 1px solid rgba(124,108,255,.35);
+      color: #c9c2ff; font-size: .85rem; font-weight: 600;
+    }
+    h1 { font-size: clamp(2.4rem, 5.2vw, 4rem); line-height: 1.08; font-weight: 800; letter-spacing: -.02em; margin: 22px 0 20px; }
+    h1 .grad { background: linear-gradient(90deg, #a99fff, var(--brand-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lead { color: var(--muted); font-size: 1.12rem; max-width: 560px; }
+    .cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 14px;
+      font-weight: 700; font-size: .98rem; transition: transform .15s ease, box-shadow .15s ease, background .15s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: linear-gradient(135deg, var(--brand), #5b8cff); box-shadow: 0 10px 30px rgba(124,108,255,.35); }
+    .btn-ghost { border: 1px solid var(--line); background: rgba(255,255,255,.04); }
+    .btn-ghost:hover { background: rgba(255,255,255,.08); }
+    .btn svg { width: 18px; height: 18px; }
+
+    .hero-icons { position: relative; height: 380px; }
+    .float {
+      position: absolute; border-radius: 28%; overflow: hidden;
+      box-shadow: 0 24px 50px rgba(0,0,0,.45); border: 1px solid rgba(255,255,255,.12);
+      animation: bob 6s ease-in-out infinite;
+    }
+    .float img { width: 100%; height: 100%; display: block; }
+    .f1 { width: 150px; height: 150px; top: 20px; left: 30%; }
+    .f2 { width: 110px; height: 110px; top: 175px; left: 2%; animation-delay: -1.5s; }
+    .f3 { width: 120px; height: 120px; top: 200px; right: 2%; animation-delay: -3s; }
+    .f4 { width: 86px; height: 86px; top: 0; right: 4%; animation-delay: -4.5s; }
+    .f5 { width: 80px; height: 80px; bottom: 0; left: 40%; animation-delay: -2.2s; }
+    @keyframes bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-14px) rotate(2deg); } }
+
+    /* Sections */
+    section { padding: 84px 0; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 40px; flex-wrap: wrap; }
+    .kicker { color: var(--brand-2); font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; }
+    h2 { font-size: clamp(1.8rem, 3.4vw, 2.5rem); font-weight: 800; letter-spacing: -.015em; line-height: 1.15; margin-top: 8px; }
+    .section-head p { color: var(--muted); max-width: 460px; }
+
+    /* Apps */
+    .apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 22px; }
+    .app {
+      display: flex; flex-direction: column; gap: 18px; padding: 26px; border-radius: var(--radius);
+      background: linear-gradient(180deg, var(--card), var(--bg-2)); border: 1px solid var(--line);
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .app:hover { transform: translateY(-4px); border-color: rgba(124,108,255,.45); box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+    .app-top { display: flex; gap: 16px; align-items: center; }
+    .app-top img { width: 72px; height: 72px; border-radius: 20px; flex: none; background: #fff1; }
+    .app h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; }
+    .tag { display: inline-block; margin-top: 6px; font-size: .78rem; font-weight: 600; color: var(--muted);
+      padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); }
+    .app p { color: var(--muted); font-size: .96rem; flex: 1; }
+    .app-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 12px;
+      background: #fff; color: #111; font-weight: 700; font-size: .9rem;
+    }
+    .play svg { width: 16px; height: 16px; }
+    .app-actions .small { color: var(--muted); font-size: .85rem; font-weight: 600; }
+    .app-actions .small:hover { color: var(--text); }
+
+    /* About */
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .panel { padding: 34px; border-radius: var(--radius); background: var(--bg-2); border: 1px solid var(--line); }
+    .panel p { color: var(--muted); margin-top: 14px; }
+    .values { display: grid; gap: 16px; }
+    .value { display: flex; gap: 16px; align-items: flex-start; padding: 22px; border-radius: 18px; background: var(--bg-2); border: 1px solid var(--line); }
+    .value .ico { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-size: 1.3rem; flex: none;
+      background: rgba(47,211,165,.12); }
+    .value h4 { font-size: 1rem; }
+    .value p { color: var(--muted); font-size: .93rem; margin-top: 2px; }
+
+    /* Contact */
+    .contact {
+      text-align: center; padding: 64px 28px; border-radius: 28px;
+      background: radial-gradient(120% 140% at 50% 0%, rgba(124,108,255,.35), transparent 60%), var(--bg-2);
+      border: 1px solid var(--line);
+    }
+    .contact p { color: var(--muted); max-width: 520px; margin: 14px auto 30px; }
+
+    footer { padding: 36px 0 48px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); margin-top: 40px; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    footer .links { display: flex; gap: 22px; flex-wrap: wrap; }
+    footer a:hover { color: var(--text); }
+
+    @media (max-width: 860px) {
+      .hero { padding-top: 64px; }
+      .hero-grid, .about { grid-template-columns: 1fr; }
+      .hero-icons { height: 300px; }
+      .f1 { width: 120px; height: 120px; }
+      .nav-links { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { .float { animation: none; } html { scroll-behavior: auto; } }
+  </style>
 </head>
 <body>
-    <h1>Chào mừng bạn đến với trang web của tôi!</h1>
-    <p>Đây là trang web hỗ trợ ứng dụng Tarot.</p>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><span class="logo-mark">🦖</span>DinoRex Studio</a>
+    <div class="nav-links">
+      <a href="#apps">Apps</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">🇻🇳 Independent Android studio</span>
+      <h1>Useful tools.<br><span class="grad">Playful games.</span></h1>
+      <p class="lead">DinoRex Studio is a one-person studio from Vietnam. I make Android apps that clean up your phone, protect your focus and fill a spare minute with something fun.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/developer?id=DinoRex" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>
+          See all apps on Google Play
+        </a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-icons" aria-hidden="true">
+      <div class="float f1"><img src="assets/smartclean.png" alt=""></div>
+      <div class="float f2"><img src="assets/partygames.png" alt=""></div>
+      <div class="float f3"><img src="assets/focusmeow.png" alt=""></div>
+      <div class="float f4"><img src="assets/horoscopez.png" alt=""></div>
+      <div class="float f5"><img src="assets/detectremote.png" alt=""></div>
+    </div>
+  </div>
+</header>
+
+<section id="apps">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="kicker">Our apps</div>
+        <h2>Live on Google Play</h2>
+      </div>
+      <p>Every app is designed, built and maintained by DinoRex. Free to download, with optional ads.</p>
+    </div>
+
+    <div class="apps">
+      <article class="app">
+        <div class="app-top">
+          <img src="assets/smartclean.png" alt="Smart Clean icon" loading="lazy">
+          <div><h3>Smart Clean: Storage Cleaner</h3><span class="tag">Tools</span></div>
+        </div>
+        <p>Find similar and duplicate photos, compress large videos and free up storage. Review your gallery with a quick swipe: keep or delete.</p>
+        <div class="app-actions">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.dinorex.smartclean.ai.storage" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
+          <a class="small" href="/Smart-Clean-policy/privacy.html">Privacy policy</a>
+        </div>
+      </article>
+
+      <article class="app">
+        <div class="app-top">
+          <img src="assets/partygames.png" alt="Party Games icon" loading="lazy">
+          <div><h3>Party Games: Mini Games</h3><span class="tag">Arcade</span></div>
+        </div>
+        <p>A bundle of quick mini games, puzzles and arcade challenges in one app. Works offline, ideal for a short break or playing with friends.</p>
+        <div class="app-actions">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.dinorex.party.games.offline.app" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
+          <a class="small" href="/Mini-Games-Policy/privacy_policy.html">Privacy policy</a>
+        </div>
+      </article>
+
+      <article class="app">
+        <div class="app-top">
+          <img src="assets/focusmeow.png" alt="Focus Meow icon" loading="lazy">
+          <div><h3>Focus Meow: Break Reminder</h3><span class="tag">Entertainment</span></div>
+        </div>
+        <p>Stay focused and cut screen time with a cute digital cat. Set app limits, run focus timers and get gentle reminders to take a break.</p>
+        <div class="app-actions">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.animal.gatekeeper" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
+          <a class="small" href="/Common-Pages/">Website</a>
+        </div>
+      </article>
+
+      <article class="app">
+        <div class="app-top">
+          <img src="assets/horoscopez.png" alt="HoroscopeZ icon" loading="lazy">
+          <div><h3>HoroscopeZ: Tarot &amp; Decisions</h3><span class="tag">Entertainment</span></div>
+        </div>
+        <p>Daily horoscopes for all 12 zodiac signs, Tarot card readings and a decision wheel for when you just can't choose. For entertainment.</p>
+        <div class="app-actions">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.horoscope.goddecisions" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
+          <a class="small" href="/DinoRexStudio/privacy-policy.html">Privacy policy</a>
+        </div>
+      </article>
+
+      <article class="app">
+        <div class="app-top">
+          <img src="assets/detectremote.png" alt="DetectRemote icon" loading="lazy">
+          <div><h3>DetectRemote</h3><span class="tag">Tools</span></div>
+        </div>
+        <p>Checks your phone for signs of unauthorized remote-control access, so you can spot suspicious apps and keep your device under your control.</p>
+        <div class="app-actions">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.nct.remotedetection" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
+          <a class="small" href="/DinoRexStudio/privacy-policy.html">Privacy policy</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="panel">
+      <div class="kicker">About</div>
+      <h2>Small studio, real apps.</h2>
+      <p>Hi, I'm Nguyễn Công Trình, the independent Android developer behind DinoRex. I design, build and publish every app myself, from the first idea to updates on Google Play.</p>
+      <p>My work covers utility tools, productivity, entertainment and casual games. The goal is always the same: something clear, useful and easy to pick up, for people anywhere in the world.</p>
+    </div>
+    <div class="values">
+      <div class="value"><div class="ico">🧹</div><div><h4>Practical tools</h4><p>Apps that solve everyday phone problems: storage, focus and security.</p></div></div>
+      <div class="value"><div class="ico">🎮</div><div><h4>Light, fun games</h4><p>Quick sessions that work offline and don't need a tutorial.</p></div></div>
+      <div class="value"><div class="ico">🔒</div><div><h4>Respect for your data</h4><p>Your photos and files stay on your device. Every app has a public privacy policy.</p></div></div>
+      <div class="value"><div class="ico">🌏</div><div><h4>Made for everyone</h4><p>Available worldwide and built to run smoothly on a wide range of Android phones.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="kicker">Contact</div>
+      <h2>Questions, feedback or partnerships?</h2>
+      <p>For app support, bug reports, advertising or business enquiries, send an email. I usually reply within a couple of days.</p>
+      <a class="btn btn-primary" href="mailto:congtrinh10061996@gmail.com">✉️ congtrinh10061996@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> DinoRex Studio · Vietnam</span>
+    <div class="links">
+      <a href="/DinoRexStudio/privacy-policy.html">Privacy Policy</a>
+      <a href="/DinoRexStudio/terms.html">Terms</a>
+      <a href="/app-ads.txt">app-ads.txt</a>
+      <a href="https://play.google.com/store/apps/developer?id=DinoRex" target="_blank" rel="noopener">Google Play</a>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
 </html>
