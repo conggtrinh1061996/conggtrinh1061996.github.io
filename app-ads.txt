@@ -1,5 +1,8 @@
 google.com, pub-3578970740605859, DIRECT, f08c47fec0942fa0
 
+# InMobi
+inmobi.com, c8139201f03c4abfb75c7a56b8cdede2, DIRECT, 83e75a7ae333ca9d
+
 # Liftoff Monetize (Vungle)
 vungle.com, 6b1ad9bbde6c056168929def, DIRECT, c107d686becd2d77
 
