@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Use — DinoRex Studio</title>
+  <meta name="description" content="Terms of Use for all Android apps and games published by DinoRex Studio on Google Play.">
+  <meta name="theme-color" content="#0f1222">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c6cff'/><stop offset='1' stop-color='%232fd3a5'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><path fill='white' d='M8 56L11 32C11 19 20 11 33 11L47 11C53 11 58 15 58 21L58 27C58 29.2 56.2 31 54 31L31 31L31 34L49 34C51.8 34 54 36 54 38.5C54 41 52 43 49.5 43L32 43L27 49L25 56Z'/><path fill='white' d='M35 31L37 34L39 31ZM41 31L43 34L45 31ZM47 31L49 34L51 31Z'/><circle cx='42' cy='19.5' r='3' fill='%23241d4f'/><path d='M37 15.5L47 13.8' stroke='%23241d4f' stroke-width='2.4' stroke-linecap='round'/><circle cx='54' cy='16.5' r='1.3' fill='%23241d4f'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0f1222; --bg-2:#161a30; --line:rgba(255,255,255,.08); --text:#eef0ff; --muted:#a3a8c7; --brand:#7c6cff; --brand-2:#2fd3a5; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    a { color: #c9c2ff; }
+    .wrap { width: min(860px, 100% - 40px); margin-inline: auto; }
+    nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); background: rgba(15,18,34,.8); border-bottom: 1px solid var(--line); }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; width: min(1120px, 100% - 40px); }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--text); text-decoration: none; }
+    .logo-mark { width: 34px; height: 34px; border-radius: 11px; overflow: hidden; background: linear-gradient(135deg, var(--brand), var(--brand-2)); }
+    .logo-mark svg { width: 100%; height: 100%; display: block; }
+    .nav-links { display: flex; gap: 22px; font-size: .92rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover, .nav-links a[aria-current] { color: var(--text); }
+    header { padding: 64px 0 28px; }
+    .kicker { color: var(--brand-2); font-weight: 700; font-size: .82rem; text-transform: uppercase; letter-spacing: .12em; }
+    h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); line-height: 1.15; margin: 10px 0 12px; letter-spacing: -.02em; }
+    .meta { color: var(--muted); font-size: .95rem; }
+    .toc { margin: 28px 0 8px; padding: 22px 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg-2); }
+    .toc h2 { font-size: 1rem; margin: 0 0 8px; }
+    .toc ol { columns: 2; padding-top: 2px; column-gap: 32px; padding-left: 20px; color: var(--muted); font-size: .93rem; }
+    .toc a { color: var(--muted); text-decoration: none; }
+    .toc a:hover { color: var(--text); }
+    main { padding-bottom: 40px; }
+    section { padding: 26px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 80px; }
+    section:last-child { border-bottom: 0; }
+    h2 { font-size: 1.35rem; margin-bottom: 10px; letter-spacing: -.01em; }
+    h3 { font-size: 1.05rem; margin: 18px 0 6px; scroll-margin-top: 80px; }
+    p, li { color: #cfd2ea; }
+    p + p { margin-top: 10px; }
+    ul, ol { padding-left: 22px; margin: 8px 0; }
+    li { margin: 4px 0; }
+    strong { color: var(--text); }
+    .note { margin-top: 12px; padding: 14px 18px; border-radius: 14px; background: rgba(47,211,165,.08); border: 1px solid rgba(47,211,165,.25); }
+    .table-wrap { overflow-x: auto; margin: 12px 0; border: 1px solid var(--line); border-radius: 14px; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--bg-2); color: var(--text); font-weight: 700; }
+    td { color: #cfd2ea; }
+    tr:last-child td { border-bottom: 0; }
+    code { font-size: .85em; background: rgba(255,255,255,.06); padding: 1px 6px; border-radius: 6px; }
+    footer { padding: 30px 0 44px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+    footer .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    footer a { color: var(--muted); text-decoration: none; margin-left: 18px; }
+    footer a:first-child { margin-left: 0; }
+    footer a:hover { color: var(--text); }
+    @media (max-width: 640px) { .toc ol { columns: 1; } .nav-links { gap: 14px; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="DinoRex Studio home">
+      <span class="logo-mark">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path fill="#fff" d="M8 56L11 32C11 19 20 11 33 11L47 11C53 11 58 15 58 21L58 27C58 29.2 56.2 31 54 31L31 31L31 34L49 34C51.8 34 54 36 54 38.5C54 41 52 43 49.5 43L32 43L27 49L25 56Z"/>
+          <path fill="#fff" d="M35 31L37 34L39 31ZM41 31L43 34L45 31ZM47 31L49 34L51 31Z"/>
+          <circle cx="42" cy="19.5" r="3" fill="#241d4f"/>
+          <path d="M37 15.5L47 13.8" stroke="#241d4f" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="54" cy="16.5" r="1.3" fill="#241d4f"/>
+        </svg>
+      </span>
+      DinoRex Studio
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms.html" aria-current="page">Terms</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header>
+    <div class="kicker">Legal</div>
+    <h1>Terms of Use</h1>
+    <p class="meta">Effective date: 18 December 2026 · Last updated: 18 December 2026</p>
+    <p class="meta" style="margin-top:8px">These Terms apply to every Android app and game published by <strong>DinoRex Studio</strong> on Google Play, including apps released after the date above.</p>
+
+    <div class="toc" role="navigation" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#acceptance">Acceptance of these Terms</a></li>
+        <li><a href="#apps">The Apps</a></li>
+        <li><a href="#eligibility">Eligibility &amp; children</a></li>
+        <li><a href="#license">License to use</a></li>
+        <li><a href="#restrictions">Acceptable use</a></li>
+        <li><a href="#ads">Advertising</a></li>
+        <li><a href="#purchases">In-app purchases</a></li>
+        <li><a href="#your-content">Your files &amp; content</a></li>
+        <li><a href="#app-notices">App-specific notices</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#third-party">Third-party services</a></li>
+        <li><a href="#ip">Intellectual property</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#updates">Updates &amp; availability</a></li>
+        <li><a href="#disclaimer">Disclaimer of warranties</a></li>
+        <li><a href="#liability">Limitation of liability</a></li>
+        <li><a href="#indemnity">Indemnity</a></li>
+        <li><a href="#termination">Termination</a></li>
+        <li><a href="#law">Governing law</a></li>
+        <li><a href="#google">Google Play terms</a></li>
+        <li><a href="#changes">Changes to these Terms</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ol>
+    </div>
+  </header>
+
+  <main>
+    <section id="acceptance">
+      <h2>1. Acceptance of these Terms</h2>
+      <p>These Terms of Use ("<strong>Terms</strong>") are an agreement between you and DinoRex Studio ("<strong>DinoRex</strong>", "<strong>we</strong>", "<strong>us</strong>" or "<strong>our</strong>"), an independent app developer based in Vietnam. By downloading, installing or using any of our apps or games (each an "<strong>App</strong>"), you agree to these Terms and to our <a href="privacy-policy.html">Privacy Policy</a>. If you do not agree, do not use the Apps and uninstall them.</p>
+    </section>
+
+    <section id="apps">
+      <h2>2. The Apps</h2>
+      <p>These Terms cover all Apps published by DinoRex Studio on Google Play under the developer name <strong>DinoRex</strong>, including Smart Clean, Party Games, Focus Meow, HoroscopeZ, DetectRemote and any App we release in the future. An App may show additional terms for specific features; if they conflict with these Terms, the additional terms apply to that feature.</p>
+    </section>
+
+    <section id="eligibility">
+      <h2>3. Eligibility and children</h2>
+      <p>You may use the Apps if you can form a binding agreement with us, or with the permission and supervision of a parent or legal guardian. If you are under the age of majority where you live, your parent or guardian must review and accept these Terms on your behalf and is responsible for your use of the Apps. Apps that may be used by children are designed in line with the Google Play Families Policy, as described in our <a href="privacy-policy.html#children">Privacy Policy</a>.</p>
+    </section>
+
+    <section id="license">
+      <h2>4. License to use</h2>
+      <p>Subject to these Terms, we grant you a personal, limited, non-exclusive, non-transferable, revocable license to download, install and use the Apps on Android devices that you own or control, for your personal, non-commercial use. We reserve all rights not expressly granted to you.</p>
+    </section>
+
+    <section id="restrictions">
+      <h2>5. Acceptable use</h2>
+      <p>You agree not to:</p>
+      <ul>
+        <li>copy, modify, translate, decompile, reverse engineer or create derivative works of the Apps, except where the law allows this despite this restriction;</li>
+        <li>remove, block, hide or interfere with ads, or use the Apps to generate invalid ad impressions or clicks (for example, through bots, scripts or repeated clicking);</li>
+        <li>rent, sell, sublicense or redistribute the Apps, or publish modified versions;</li>
+        <li>bypass security, licensing or in-app purchase mechanisms, or use cheats, hacks or unauthorized third-party software;</li>
+        <li>use the Apps for any unlawful purpose or to infringe anyone's rights, including accessing devices or data that you are not authorized to access;</li>
+        <li>interfere with or disrupt the Apps or the services and networks they rely on.</li>
+      </ul>
+    </section>
+
+    <section id="ads">
+      <h2>6. Advertising</h2>
+      <p>The Apps are free to download and are supported by ads served by Google AdMob and its partners. Ads may appear as banners, full-screen ads, native ads within the App or ads shown when you open the App. Ads are provided by third parties; we do not control and are not responsible for their content or for any products, services or websites they promote. Your dealings with advertisers are solely between you and the advertiser. Information on how ads use data and how to manage your ad choices is in our <a href="privacy-policy.html#consent">Privacy Policy</a>.</p>
+    </section>
+
+    <section id="purchases">
+      <h2>7. In-app purchases</h2>
+      <p>Some Apps may offer optional paid features, such as removing ads, digital items or subscriptions. If they do:</p>
+      <ul>
+        <li>All purchases are processed by <strong>Google Play</strong> and governed by the Google Play Terms of Service. We do not receive or store your payment details.</li>
+        <li>Prices, including applicable taxes, are shown in Google Play before you confirm a purchase.</li>
+        <li>Subscriptions renew automatically at the end of each billing period unless you cancel at least 24 hours before renewal in <em>Google Play &gt; Payments &amp; subscriptions</em>. Uninstalling the App does not cancel a subscription.</li>
+        <li>Refunds are handled under <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play's refund policy</a>. You can also contact us and we will help where we can.</li>
+        <li>Virtual items, coins or rewards have no real-money value, cannot be exchanged for cash and may be lost if you uninstall the App or clear its data, unless the App states otherwise.</li>
+      </ul>
+      <p>Nothing in these Terms limits any rights you have under consumer protection law that cannot be waived.</p>
+    </section>
+
+    <section id="your-content">
+      <h2>8. Your files and content</h2>
+      <p>You keep all rights to your photos, videos, files and other content. Apps that work with your content process it on your device only, to provide the features you choose. Some features can permanently delete, move or compress files. You are responsible for reviewing items before confirming such actions and for keeping backups of important data. Where the Android system or the App provides a trash or recovery option, deleted items may be recoverable only for a limited time.</p>
+    </section>
+
+    <section id="app-notices">
+      <h2>9. App-specific notices</h2>
+      <ul>
+        <li><strong>Storage and cleaning tools (e.g. Smart Clean):</strong> results such as "duplicate", "similar" or "blurry" are automated suggestions and may not always be accurate. Compression may reduce file quality. Always check before deleting or replacing originals.</li>
+        <li><strong>Focus and screen-time tools (e.g. Focus Meow):</strong> limits and reminders are aids to help you build better habits. They may not work on all devices, may be stopped by battery-saving settings, and are not parental-control or medical tools.</li>
+        <li><strong>Horoscope, Tarot and decision features (e.g. HoroscopeZ):</strong> for entertainment only. They are not scientific and do not provide professional, medical, legal, financial or psychological advice. Do not rely on them for important decisions.</li>
+        <li><strong>Security tools (e.g. DetectRemote):</strong> scans look for common signs of remote-control access and cannot detect every threat. A clean result does not guarantee your device is secure. These tools are not a replacement for antivirus software, official security updates or professional help.</li>
+        <li><strong>Games (e.g. Party Games):</strong> take regular breaks and play in a safe place. Game progress is stored on your device and may be lost if you uninstall the game or clear its data.</li>
+      </ul>
+    </section>
+
+    <section id="privacy">
+      <h2>10. Privacy</h2>
+      <p>Our <a href="privacy-policy.html">Privacy Policy</a> explains what information is collected when you use the Apps, how it is used and shared, and your choices and rights. It forms part of these Terms.</p>
+    </section>
+
+    <section id="third-party">
+      <h2>11. Third-party services</h2>
+      <p>The Apps rely on third-party services such as Google Play, Google AdMob, Firebase and ad network partners, and may contain links to third-party websites. These services are governed by their own terms and policies. We are not responsible for third-party services, content or practices.</p>
+    </section>
+
+    <section id="ip">
+      <h2>12. Intellectual property</h2>
+      <p>The Apps, including their code, design, graphics, characters, sounds, text, names, logos and the "DinoRex Studio" brand, are owned by DinoRex Studio or its licensors and are protected by copyright, trademark and other laws. Android and Google Play are trademarks of Google LLC. Other trademarks belong to their respective owners.</p>
+    </section>
+
+    <section id="feedback">
+      <h2>13. Feedback</h2>
+      <p>If you send us ideas, suggestions or bug reports, you allow us to use them to improve the Apps without any obligation or payment to you.</p>
+    </section>
+
+    <section id="updates">
+      <h2>14. Updates and availability</h2>
+      <p>We may update the Apps to add, change or remove features, fix bugs or meet legal and platform requirements. Some updates may be needed to keep using an App. We may suspend or discontinue any App at any time. The Apps may not be available in every country or compatible with every device.</p>
+    </section>
+
+    <section id="disclaimer">
+      <h2>15. Disclaimer of warranties</h2>
+      <p>To the maximum extent permitted by law, the Apps are provided "<strong>as is</strong>" and "<strong>as available</strong>", without warranties of any kind, whether express or implied, including warranties of merchantability, fitness for a particular purpose, accuracy and non-infringement. We do not warrant that the Apps will be uninterrupted, error-free, secure or free of harmful components, or that any result will be accurate or reliable. Some jurisdictions do not allow these exclusions, so some of them may not apply to you.</p>
+    </section>
+
+    <section id="liability">
+      <h2>16. Limitation of liability</h2>
+      <p>To the maximum extent permitted by law, DinoRex Studio will not be liable for any indirect, incidental, special, consequential or punitive damages, or for any loss of data, files, profits, revenue or goodwill, arising from or related to your use of, or inability to use, the Apps, even if we have been advised of the possibility of such damages.</p>
+      <p>Our total liability for any claim relating to the Apps will not exceed the greater of (a) the amount you paid us for the relevant App in the 12 months before the claim, or (b) USD 50.</p>
+      <p>Nothing in these Terms excludes or limits liability that cannot be excluded or limited under applicable law, such as liability for death or personal injury caused by negligence, or for fraud.</p>
+    </section>
+
+    <section id="indemnity">
+      <h2>17. Indemnity</h2>
+      <p>To the extent permitted by law, you agree to indemnify and hold harmless DinoRex Studio from any claims, losses and expenses (including reasonable legal fees) arising from your misuse of the Apps or your breach of these Terms.</p>
+    </section>
+
+    <section id="termination">
+      <h2>18. Termination</h2>
+      <p>You may stop using the Apps at any time by uninstalling them. We may suspend or end your right to use the Apps if you breach these Terms. Sections that by their nature should survive termination (including intellectual property, disclaimers, limitation of liability, indemnity and governing law) will survive.</p>
+    </section>
+
+    <section id="law">
+      <h2>19. Governing law and disputes</h2>
+      <p>These Terms are governed by the laws of the Socialist Republic of Vietnam, without regard to conflict-of-law rules. Before filing any claim, please contact us so we can try to resolve the issue informally. If you are a consumer, you also keep the protection of the mandatory laws of your country of residence and may bring proceedings in your local courts where the law allows.</p>
+    </section>
+
+    <section id="google">
+      <h2>20. Google Play terms</h2>
+      <p>These Terms are between you and DinoRex Studio only, not Google. Google LLC is not responsible for the Apps or their content. Your use of Google Play is also subject to the <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play Terms of Service</a>.</p>
+    </section>
+
+    <section id="changes">
+      <h2>21. Changes to these Terms</h2>
+      <p>We may update these Terms from time to time. The updated version will be posted on this page with a new "Last updated" date. If the changes are material, we will notify you in the App where appropriate. Continuing to use the Apps after changes take effect means you accept the updated Terms.</p>
+    </section>
+
+    <section id="contact">
+      <h2>22. Contact us</h2>
+      <p>For questions about these Terms, support or business enquiries:</p>
+      <p><strong>DinoRex Studio</strong><br>Vietnam<br>Email: <a href="mailto:congtrinh10061996@gmail.com">congtrinh10061996@gmail.com</a></p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> DinoRex Studio · Vietnam</span>
+    <span><a href="index.html">Home</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

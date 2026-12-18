@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — DinoRex Studio</title>
+  <meta name="description" content="Privacy Policy for all Android apps and games published by DinoRex Studio on Google Play.">
+  <meta name="theme-color" content="#0f1222">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c6cff'/><stop offset='1' stop-color='%232fd3a5'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><path fill='white' d='M8 56L11 32C11 19 20 11 33 11L47 11C53 11 58 15 58 21L58 27C58 29.2 56.2 31 54 31L31 31L31 34L49 34C51.8 34 54 36 54 38.5C54 41 52 43 49.5 43L32 43L27 49L25 56Z'/><path fill='white' d='M35 31L37 34L39 31ZM41 31L43 34L45 31ZM47 31L49 34L51 31Z'/><circle cx='42' cy='19.5' r='3' fill='%23241d4f'/><path d='M37 15.5L47 13.8' stroke='%23241d4f' stroke-width='2.4' stroke-linecap='round'/><circle cx='54' cy='16.5' r='1.3' fill='%23241d4f'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0f1222; --bg-2:#161a30; --line:rgba(255,255,255,.08); --text:#eef0ff; --muted:#a3a8c7; --brand:#7c6cff; --brand-2:#2fd3a5; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    a { color: #c9c2ff; }
+    .wrap { width: min(860px, 100% - 40px); margin-inline: auto; }
+    nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); background: rgba(15,18,34,.8); border-bottom: 1px solid var(--line); }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; width: min(1120px, 100% - 40px); }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--text); text-decoration: none; }
+    .logo-mark { width: 34px; height: 34px; border-radius: 11px; overflow: hidden; background: linear-gradient(135deg, var(--brand), var(--brand-2)); }
+    .logo-mark svg { width: 100%; height: 100%; display: block; }
+    .nav-links { display: flex; gap: 22px; font-size: .92rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover, .nav-links a[aria-current] { color: var(--text); }
+    header { padding: 64px 0 28px; }
+    .kicker { color: var(--brand-2); font-weight: 700; font-size: .82rem; text-transform: uppercase; letter-spacing: .12em; }
+    h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); line-height: 1.15; margin: 10px 0 12px; letter-spacing: -.02em; }
+    .meta { color: var(--muted); font-size: .95rem; }
+    .toc { margin: 28px 0 8px; padding: 22px 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg-2); }
+    .toc h2 { font-size: 1rem; margin: 0 0 8px; }
+    .toc ol { columns: 2; padding-top: 2px; column-gap: 32px; padding-left: 20px; color: var(--muted); font-size: .93rem; }
+    .toc a { color: var(--muted); text-decoration: none; }
+    .toc a:hover { color: var(--text); }
+    main { padding-bottom: 40px; }
+    section { padding: 26px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 80px; }
+    section:last-child { border-bottom: 0; }
+    h2 { font-size: 1.35rem; margin-bottom: 10px; letter-spacing: -.01em; }
+    h3 { font-size: 1.05rem; margin: 18px 0 6px; scroll-margin-top: 80px; }
+    p, li { color: #cfd2ea; }
+    p + p { margin-top: 10px; }
+    ul, ol { padding-left: 22px; margin: 8px 0; }
+    li { margin: 4px 0; }
+    strong { color: var(--text); }
+    .note { margin-top: 12px; padding: 14px 18px; border-radius: 14px; background: rgba(47,211,165,.08); border: 1px solid rgba(47,211,165,.25); }
+    .table-wrap { overflow-x: auto; margin: 12px 0; border: 1px solid var(--line); border-radius: 14px; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--bg-2); color: var(--text); font-weight: 700; }
+    td { color: #cfd2ea; }
+    tr:last-child td { border-bottom: 0; }
+    code { font-size: .85em; background: rgba(255,255,255,.06); padding: 1px 6px; border-radius: 6px; }
+    footer { padding: 30px 0 44px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+    footer .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    footer a { color: var(--muted); text-decoration: none; margin-left: 18px; }
+    footer a:first-child { margin-left: 0; }
+    footer a:hover { color: var(--text); }
+    @media (max-width: 640px) { .toc ol { columns: 1; } .nav-links { gap: 14px; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="DinoRex Studio home">
+      <span class="logo-mark">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path fill="#fff" d="M8 56L11 32C11 19 20 11 33 11L47 11C53 11 58 15 58 21L58 27C58 29.2 56.2 31 54 31L31 31L31 34L49 34C51.8 34 54 36 54 38.5C54 41 52 43 49.5 43L32 43L27 49L25 56Z"/>
+          <path fill="#fff" d="M35 31L37 34L39 31ZM41 31L43 34L45 31ZM47 31L49 34L51 31Z"/>
+          <circle cx="42" cy="19.5" r="3" fill="#241d4f"/>
+          <path d="M37 15.5L47 13.8" stroke="#241d4f" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="54" cy="16.5" r="1.3" fill="#241d4f"/>
+        </svg>
+      </span>
+      DinoRex Studio
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header>
+    <div class="kicker">Legal</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: 18 December 2026 · Last updated: 18 December 2026</p>
+    <p class="meta" style="margin-top:8px">This Privacy Policy applies to every Android app and game published by <strong>DinoRex Studio</strong> on Google Play, including apps released after the date above.</p>
+
+    <div class="toc" role="navigation" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#who-we-are">Who we are</a></li>
+        <li><a href="#apps-covered">Apps covered</a></li>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#data-we-collect">Information we collect</a></li>
+        <li><a href="#on-device">Data processed on your device</a></li>
+        <li><a href="#permissions">Device permissions</a></li>
+        <li><a href="#third-parties">Advertising, analytics &amp; third parties</a></li>
+        <li><a href="#how-we-use">How we use information</a></li>
+        <li><a href="#legal-bases">Legal bases (EEA/UK)</a></li>
+        <li><a href="#consent">Consent &amp; your ad choices</a></li>
+        <li><a href="#sharing">Sharing &amp; disclosure</a></li>
+        <li><a href="#retention">Data retention</a></li>
+        <li><a href="#deletion">Deleting your data</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#children">Children's privacy</a></li>
+        <li><a href="#transfers">International transfers</a></li>
+        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#us-residents">US state privacy rights</a></li>
+        <li><a href="#app-details">App-specific details</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ol>
+    </div>
+  </header>
+
+  <main>
+    <section id="who-we-are">
+      <h2>1. Who we are</h2>
+      <p>DinoRex Studio ("<strong>DinoRex</strong>", "<strong>we</strong>", "<strong>us</strong>" or "<strong>our</strong>") is an independent Android app and game developer based in Vietnam. We publish apps on Google Play under the developer name <strong>DinoRex</strong>. We are responsible for the personal information processed through our apps as described in this policy.</p>
+      <p>Contact for all privacy matters: <a href="mailto:congtrinh10061996@gmail.com">congtrinh10061996@gmail.com</a></p>
+    </section>
+
+    <section id="apps-covered">
+      <h2>2. Apps covered</h2>
+      <p>This policy covers all apps published by DinoRex Studio on Google Play (each an "<strong>App</strong>", together the "<strong>Apps</strong>"). The current list is below. New apps are covered by this policy from the day they are published, even before they are added to this table.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>App</th><th>Package name</th><th>Details</th></tr></thead>
+          <tbody>
+            <tr><td>Smart Clean: Storage Cleaner</td><td><code>com.dinorex.smartclean.ai.storage</code></td><td><a href="#smart-clean">See details</a></td></tr>
+            <tr><td>Party Games: Mini Games</td><td><code>com.dinorex.party.games.offline.app</code></td><td><a href="#party-games">See details</a></td></tr>
+            <tr><td>Focus Meow: Break Reminder</td><td><code>com.animal.gatekeeper</code></td><td><a href="#focus-meow">See details</a></td></tr>
+            <tr><td>HoroscopeZ: Tarot &amp; Decisions</td><td><code>com.horoscope.goddecisions</code></td><td><a href="#horoscopez">See details</a></td></tr>
+            <tr><td>DetectRemote</td><td><code>com.nct.remotedetection</code></td><td><a href="#detectremote">See details</a></td></tr>
+            <!-- New app: add a row here and, if needed, a section under "App-specific details". -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="summary">
+      <h2>3. Summary</h2>
+      <ul>
+        <li>Our Apps do <strong>not</strong> require you to create an account, and we do not ask for your name, phone number or address.</li>
+        <li>Your photos, videos, files and app usage data that our Apps work on are processed <strong>on your device</strong>. We do not upload them to our servers.</li>
+        <li>Our Apps are free and supported by ads. Advertising and analytics partners (such as Google AdMob and Google Firebase) automatically collect certain device and usage information, as explained below.</li>
+        <li>Where required by law (for example in the EEA, UK and Switzerland), we ask for your consent before personalized ads are shown. You can change your choice at any time.</li>
+        <li><strong>We do not sell your personal information for money.</strong> Some sharing with ad partners may count as "sharing" or "targeted advertising" under certain US state laws; you can opt out (see <a href="#us-residents">Section 18</a>).</li>
+      </ul>
+    </section>
+
+    <section id="data-we-collect">
+      <h2>4. Information we collect</h2>
+      <h3>4.1 Information you give us</h3>
+      <p>If you contact us by email, we receive your email address and anything you include in your message (for example, a description of a bug or screenshots). We use it only to reply and to provide support.</p>
+
+      <h3>4.2 Information collected automatically</h3>
+      <p>When you use an App, our third-party service providers may automatically collect:</p>
+      <ul>
+        <li><strong>Device identifiers:</strong> the Android Advertising ID (AAID), App Set ID and Firebase installation ID.</li>
+        <li><strong>Device and app information:</strong> device model, manufacturer, Android version, language, time zone, screen size, network type, mobile carrier, app version.</li>
+        <li><strong>Approximate location:</strong> country or region derived from your IP address. Our Apps do not request precise (GPS) location.</li>
+        <li><strong>App activity:</strong> app opens, screens viewed, features used, session length, in-app events, and ad impressions and clicks.</li>
+        <li><strong>Diagnostics:</strong> crash logs, error reports and performance data.</li>
+      </ul>
+
+      <h3>4.3 Information stored only on your device</h3>
+      <p>Settings, preferences, game progress, scores and similar data are saved locally on your device. We cannot access this data.</p>
+    </section>
+
+    <section id="on-device">
+      <h2>5. Data processed on your device</h2>
+      <p>Some Apps need to read content on your phone to work, for example photos and videos (to find duplicates or compress videos), app usage statistics (to show screen time) or the list of installed apps (to check for remote-control apps). This processing happens <strong>entirely on your device</strong>, including any on-device machine-learning features.</p>
+      <ul>
+        <li>This content is <strong>not</strong> uploaded to our servers, and we do not have servers that receive it.</li>
+        <li>It is <strong>not</strong> shared with advertisers or analytics providers.</li>
+        <li>It is used only to provide the feature you asked for.</li>
+      </ul>
+      <p class="note">When an App deletes or changes your files, it only does so after you confirm. Deleted items may be recoverable from the system trash or the App's trash for a limited time, depending on your device.</p>
+    </section>
+
+    <section id="permissions">
+      <h2>6. Device permissions</h2>
+      <p>Each App requests only the permissions it needs for its features. Android shows a permission prompt, and sensitive permissions are explained in the App before you are asked. You can refuse or revoke any permission in <em>Settings &gt; Apps &gt; [App] &gt; Permissions</em>; the related feature will then stop working, but the rest of the App remains usable.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Permission</th><th>Why it is used</th></tr></thead>
+          <tbody>
+            <tr><td>Photos &amp; videos / media access</td><td>To scan, sort, compress, move to trash or delete media that you choose (Smart Clean).</td></tr>
+            <tr><td>Usage access</td><td>To measure screen time and enforce app limits you set (Focus Meow).</td></tr>
+            <tr><td>Display over other apps</td><td>To show break reminders or the focus screen on top of a limited app (Focus Meow).</td></tr>
+            <tr><td>Query installed apps</td><td>To check installed apps for remote-control or screen-sharing capabilities (DetectRemote).</td></tr>
+            <tr><td>Notifications</td><td>To send reminders, results and progress updates you can turn off at any time.</td></tr>
+            <tr><td>Internet &amp; network state</td><td>To load ads, send analytics and crash reports, and fetch content such as daily horoscopes.</td></tr>
+            <tr><td>Advertising ID (<code>AD_ID</code>)</td><td>Used by ad and analytics partners as described in Section 7, subject to your consent and device settings.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="third-parties">
+      <h2>7. Advertising, analytics &amp; third parties</h2>
+      <p>Our Apps use third-party services that collect information under their own privacy policies. We encourage you to read them.</p>
+
+      <h3>7.1 Advertising</h3>
+      <p>We use <strong>Google AdMob</strong> to show ads. AdMob may use mediation and bidding to request ads from other ad networks and exchanges. Depending on the App and your region, these may include:</p>
+      <ul>
+        <li>Google AdMob / Google Ad Manager — <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps that use its services</a></li>
+        <li>Meta Audience Network — <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+        <li>Pangle — <a href="https://www.pangleglobal.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
+        <li>Mintegral — <a href="https://www.mintegral.com/en/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
+        <li>Liftoff Monetize (Vungle) — <a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+        <li>Moloco — <a href="https://www.moloco.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></li>
+        <li>InMobi — <a href="https://www.inmobi.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></li>
+        <li>Other ad exchanges that bid through AdMob. The full, current list of Google's ad technology providers is available in the consent form shown in the App and at <a href="https://support.google.com/admob/answer/9012903" target="_blank" rel="noopener">Google's ad technology providers list</a>.</li>
+      </ul>
+      <p>Ad partners may use the information listed in Section 4.2 to show ads, limit how often you see the same ad, measure ad performance, prevent fraud and, where you have allowed it, show personalized ads based on your interests.</p>
+
+      <h3>7.2 Analytics and crash reporting</h3>
+      <ul>
+        <li><strong>Google Firebase Analytics</strong> — helps us understand how the Apps are used so we can improve them. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a></li>
+        <li><strong>Firebase Crashlytics</strong> — collects crash reports and diagnostic data so we can fix bugs.</li>
+      </ul>
+
+      <h3>7.3 Google Play</h3>
+      <p>Apps are distributed through Google Play. If an App offers in-app purchases, payments are processed by <strong>Google Play Billing</strong>; we never receive your card or bank details. Google's processing is covered by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+    </section>
+
+    <section id="how-we-use">
+      <h2>8. How we use information</h2>
+      <ul>
+        <li>To provide, maintain and improve the Apps and their features.</li>
+        <li>To show ads that keep the Apps free, and to measure their performance.</li>
+        <li>To understand usage, fix crashes and improve performance and compatibility.</li>
+        <li>To respond to your messages and support requests.</li>
+        <li>To detect and prevent fraud, abuse and security issues.</li>
+        <li>To comply with legal obligations and Google Play policies.</li>
+      </ul>
+      <p>We do not use your information to make decisions that produce legal or similarly significant effects on you.</p>
+    </section>
+
+    <section id="legal-bases">
+      <h2>9. Legal bases for processing (EEA, UK and Switzerland)</h2>
+      <ul>
+        <li><strong>Consent</strong> — personalized advertising and access to information on your device for advertising purposes.</li>
+        <li><strong>Legitimate interests</strong> — analytics, crash reporting, non-personalized advertising, fraud prevention and improving the Apps, balanced against your rights.</li>
+        <li><strong>Performance of a contract</strong> — providing the App features you use and handling purchases.</li>
+        <li><strong>Legal obligation</strong> — responding to lawful requests and keeping required records.</li>
+      </ul>
+    </section>
+
+    <section id="consent">
+      <h2>10. Consent and your ad choices</h2>
+      <ul>
+        <li><strong>Consent form:</strong> In regions where it is required (including the EEA, UK and Switzerland), our Apps show a consent message powered by Google's User Messaging Platform (IAB TCF) before personalized ads are served.</li>
+        <li><strong>Change your choice:</strong> Open the App's <em>Settings &gt; Privacy options</em> (or similar) to review or withdraw consent at any time.</li>
+        <li><strong>Advertising ID:</strong> On Android you can reset or delete your Advertising ID in <em>Settings &gt; Privacy &gt; Ads</em> (or <em>Settings &gt; Google &gt; Ads</em>). If you delete it, apps receive a string of zeros instead of an identifier.</li>
+        <li><strong>Non-personalized ads:</strong> If you decline personalization, you will still see ads, but they will be based on context (such as the App and your approximate location) rather than your interests.</li>
+      </ul>
+    </section>
+
+    <section id="sharing">
+      <h2>11. Sharing and disclosure</h2>
+      <p>We share information only:</p>
+      <ul>
+        <li>With the advertising, analytics and service providers listed in Section 7, for the purposes described there;</li>
+        <li>When required by law, court order or a valid government request;</li>
+        <li>To protect the rights, safety and property of our users, DinoRex Studio or others;</li>
+        <li>In connection with a merger, acquisition or sale of assets, in which case this policy will continue to apply to your information;</li>
+        <li>With your consent.</li>
+      </ul>
+    </section>
+
+    <section id="retention">
+      <h2>12. Data retention</h2>
+      <ul>
+        <li><strong>On-device data</strong> stays on your device until you clear the App's data or uninstall the App.</li>
+        <li><strong>Support emails</strong> are kept for as long as needed to resolve your request and for up to 24 months afterwards, unless you ask us to delete them sooner.</li>
+        <li><strong>Analytics data</strong> in Firebase is kept for up to 14 months. Crash reports are kept for up to 90 days.</li>
+        <li><strong>Advertising data</strong> is retained by each ad partner according to its own policy.</li>
+      </ul>
+    </section>
+
+    <section id="deletion">
+      <h2>13. Deleting your data</h2>
+      <p>Because our Apps do not use accounts, most data can be deleted directly by you:</p>
+      <ul>
+        <li><strong>Delete on-device data:</strong> <em>Settings &gt; Apps &gt; [App] &gt; Storage &gt; Clear data</em>, or uninstall the App.</li>
+        <li><strong>Reset advertising data:</strong> reset or delete your Advertising ID as described in Section 10.</li>
+        <li><strong>Request deletion of other data:</strong> email <a href="mailto:congtrinh10061996@gmail.com?subject=Data%20deletion%20request">congtrinh10061996@gmail.com</a> with the subject "Data deletion request" and the name of the App. If possible, include your Firebase installation ID or Advertising ID (shown in the App's settings where available) so we can locate the data. We will respond within 30 days and delete analytics data linked to that identifier, along with any support emails from you.</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>14. Security</h2>
+      <p>We use reasonable technical and organizational measures to protect information, including encrypted (HTTPS/TLS) connections for data sent by the Apps and the SDKs we use. No method of transmission or storage is 100% secure, so we cannot guarantee absolute security.</p>
+    </section>
+
+    <section id="children">
+      <h2>15. Children's privacy</h2>
+      <p>Most of our Apps are intended for a general audience and are not directed at children. Some Apps (such as games) may be designed for a mixed audience that includes children. For those Apps:</p>
+      <ul>
+        <li>We comply with the Google Play <a href="https://support.google.com/googleplay/android-developer/answer/9893335" target="_blank" rel="noopener">Families Policy</a>, the US Children's Online Privacy Protection Act (COPPA), the GDPR and other applicable children's privacy laws.</li>
+        <li>An age screen may be shown when the App starts. If a user indicates they are under the age of digital consent in their country (13 in the US; up to 16 in some EEA countries), the App treats them as a child.</li>
+        <li>For children, ads are served as <strong>child-directed and non-personalized</strong>, only through ad networks certified for Google Play's Families program, and with content limited to suitable ratings. The Advertising ID and other persistent identifiers are not used for interest-based advertising, profiling or cross-app tracking.</li>
+        <li>We do not knowingly collect personal information such as name, email, photos or precise location from children.</li>
+      </ul>
+      <p>If you are a parent or guardian and believe your child has provided personal information to us, contact us at <a href="mailto:congtrinh10061996@gmail.com">congtrinh10061996@gmail.com</a> and we will delete it.</p>
+    </section>
+
+    <section id="transfers">
+      <h2>16. International transfers</h2>
+      <p>DinoRex Studio is based in Vietnam, and our service providers (such as Google) may process information in the United States and other countries. Where required, these providers rely on appropriate safeguards such as the European Commission's Standard Contractual Clauses.</p>
+    </section>
+
+    <section id="rights">
+      <h2>17. Your rights</h2>
+      <p>Depending on where you live, including under the EU/UK GDPR and Vietnam's personal data protection laws, you may have the right to:</p>
+      <ul>
+        <li>access the personal information we hold about you;</li>
+        <li>correct inaccurate information;</li>
+        <li>delete your information;</li>
+        <li>restrict or object to processing, including for direct marketing or personalized ads;</li>
+        <li>data portability;</li>
+        <li>withdraw consent at any time, without affecting earlier processing;</li>
+        <li>lodge a complaint with your local data protection authority.</li>
+      </ul>
+      <p>To exercise these rights, email <a href="mailto:congtrinh10061996@gmail.com">congtrinh10061996@gmail.com</a>. We may need to verify your request and will respond within 30 days (or the period required by law).</p>
+    </section>
+
+    <section id="us-residents">
+      <h2>18. US state privacy rights</h2>
+      <p>If you live in California, Virginia, Colorado, Connecticut, Utah, Texas, Oregon or another US state with a consumer privacy law, you may have the right to know, access, correct and delete personal information, and to opt out of "selling", "sharing" or "targeted advertising".</p>
+      <ul>
+        <li><strong>Categories collected</strong> in the last 12 months: identifiers (Advertising ID, App Set ID, installation ID, IP address), internet or electronic network activity (app interactions, ad interactions), approximate geolocation, and device information.</li>
+        <li><strong>Sources:</strong> your device, via the Apps and the SDKs in Section 7.</li>
+        <li><strong>Disclosed to:</strong> advertising networks and analytics providers.</li>
+        <li><strong>Sensitive personal information:</strong> we do not collect it for the purpose of inferring characteristics about you.</li>
+        <li><strong>How to opt out:</strong> use the App's <em>Settings &gt; Privacy options</em>, delete or reset your Advertising ID, or email us. We honor Global Privacy Control (GPC) signals where technically possible.</li>
+      </ul>
+      <p>We will not discriminate against you for exercising your rights. You may use an authorized agent to submit a request on your behalf.</p>
+    </section>
+
+    <section id="app-details">
+      <h2>19. App-specific details</h2>
+      <p>This section adds information that applies only to particular Apps. Everything above still applies.</p>
+
+      <h3 id="smart-clean">Smart Clean: Storage Cleaner</h3>
+      <ul>
+        <li>Reads photos and videos on your device to find similar, duplicate, blurry and large files, and to compress videos. Analysis, including on-device AI classification, runs locally.</li>
+        <li>Media is never uploaded or shared. Files are moved to trash or deleted only after you confirm.</li>
+      </ul>
+
+      <h3 id="party-games">Party Games: Mini Games</h3>
+      <ul>
+        <li>Designed for a mixed audience that may include children. Section 15 applies.</li>
+        <li>Game progress, scores and settings are stored locally. Games work offline; ads load only when an internet connection is available.</li>
+      </ul>
+
+      <h3 id="focus-meow">Focus Meow: Break Reminder</h3>
+      <ul>
+        <li>With your permission, reads app usage statistics to show screen time and enforce the limits you set, and may display reminders over other apps.</li>
+        <li>Usage statistics, limits and focus history stay on your device and are never uploaded.</li>
+      </ul>
+
+      <h3 id="horoscopez">HoroscopeZ: Tarot &amp; Decisions</h3>
+      <ul>
+        <li>Your zodiac sign or birth date, if you enter one, is stored on your device and used only to show the matching content.</li>
+        <li>Horoscopes, Tarot readings and the decision wheel are for entertainment only.</li>
+      </ul>
+
+      <h3 id="detectremote">DetectRemote</h3>
+      <ul>
+        <li>With your permission, reads the list of installed apps and related system settings (for example, which apps have accessibility, device-admin or screen-sharing capabilities) to flag possible remote-control access.</li>
+        <li>Scan results stay on your device and are not sent to us or any third party.</li>
+      </ul>
+      <!-- New app: copy one <h3 id="..."> + <ul> block here. -->
+    </section>
+
+    <section id="changes">
+      <h2>20. Changes to this policy</h2>
+      <p>We may update this Privacy Policy from time to time, for example when we release a new App or add a service provider. We will post the updated version on this page and change the "Last updated" date. If the changes are significant, we will also notify you in the App where appropriate.</p>
+    </section>
+
+    <section id="contact">
+      <h2>21. Contact us</h2>
+      <p>If you have any questions about this Privacy Policy or want to exercise your rights, contact:</p>
+      <p><strong>DinoRex Studio</strong><br>Vietnam<br>Email: <a href="mailto:congtrinh10061996@gmail.com">congtrinh10061996@gmail.com</a></p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> DinoRex Studio · Vietnam</span>
+    <span><a href="index.html">Home</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
