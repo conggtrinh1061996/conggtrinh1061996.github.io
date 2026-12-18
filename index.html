@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DinoRex Studio — Android apps &amp; casual games</title>
-  <meta name="description" content="DinoRex Studio is an independent Android developer from Vietnam, making Smart Clean, Party Games, Focus Meow, HoroscopeZ and DetectRemote.">
+  <meta name="description" content="DinoRex Studio is an independent Android studio from Vietnam, making Smart Clean, Party Games, Focus Meow, HoroscopeZ and DetectRemote.">
   <meta property="og:title" content="DinoRex Studio — Android apps & casual games">
-  <meta property="og:description" content="Practical tools and playful games for Android, made by an independent developer from Vietnam.">
+  <meta property="og:description" content="Practical tools and playful games for Android, made by an independent studio from Vietnam.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0f1222">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦖</text></svg>">
@@ -134,6 +134,7 @@
       background: rgba(47,211,165,.12); }
     .value h4 { font-size: 1rem; }
     .value p { color: var(--muted); font-size: .93rem; margin-top: 2px; }
+    .value a { color: #c9c2ff; text-decoration: underline; text-underline-offset: 3px; }
 
     /* Contact */
     .contact {
@@ -162,7 +163,10 @@
 
 <nav>
   <div class="wrap">
-    <a href="#" class="logo"><span class="logo-mark">🦖</span>DinoRex Studio</a>
+    <a href="#" class="logo" aria-label="DinoRex Studio home">
+      <span class="logo-mark">🦖</span>
+      DinoRex Studio
+    </a>
     <div class="nav-links">
       <a href="#apps">Apps</a>
       <a href="#about">About</a>
@@ -176,7 +180,7 @@
     <div>
       <span class="eyebrow">🇻🇳 Independent Android studio</span>
       <h1>Useful tools.<br><span class="grad">Playful games.</span></h1>
-      <p class="lead">DinoRex Studio is a one-person studio from Vietnam. I make Android apps that clean up your phone, protect your focus and fill a spare minute with something fun.</p>
+      <p class="lead">DinoRex Studio is an independent studio from Vietnam. We make Android apps that clean up your phone, protect your focus and fill a spare minute with something fun.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/developer?id=DinoRex" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>
@@ -202,9 +206,11 @@
         <div class="kicker">Our apps</div>
         <h2>Live on Google Play</h2>
       </div>
-      <p>Every app is designed, built and maintained by DinoRex. Free to download, with optional ads.</p>
+      <p>Every app is designed, built and maintained by DinoRex Studio. Free to download, supported by ads.</p>
     </div>
 
+    <!-- To add a new app: copy one <article>, change icon, name, text, Play link.
+         Privacy link stays privacy-policy.html (add an #anchor if the app has its own section). -->
     <div class="apps">
       <article class="app">
         <div class="app-top">
@@ -215,7 +221,7 @@
         <div class="app-actions">
           <a class="play" href="https://play.google.com/store/apps/details?id=com.dinorex.smartclean.ai.storage" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
-          <a class="small" href="/Smart-Clean-policy/privacy.html">Privacy policy</a>
+          <a class="small" href="privacy-policy.html#smart-clean">Privacy policy</a>
         </div>
       </article>
 
@@ -228,20 +234,20 @@
         <div class="app-actions">
           <a class="play" href="https://play.google.com/store/apps/details?id=com.dinorex.party.games.offline.app" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
-          <a class="small" href="/Mini-Games-Policy/privacy_policy.html">Privacy policy</a>
+          <a class="small" href="privacy-policy.html#party-games">Privacy policy</a>
         </div>
       </article>
 
       <article class="app">
         <div class="app-top">
           <img src="assets/focusmeow.png" alt="Focus Meow icon" loading="lazy">
-          <div><h3>Focus Meow: Break Reminder</h3><span class="tag">Entertainment</span></div>
+          <div><h3>Focus Meow: Break Reminder</h3><span class="tag">Productivity</span></div>
         </div>
         <p>Stay focused and cut screen time with a cute digital cat. Set app limits, run focus timers and get gentle reminders to take a break.</p>
         <div class="app-actions">
           <a class="play" href="https://play.google.com/store/apps/details?id=com.animal.gatekeeper" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
-          <a class="small" href="/Common-Pages/">Website</a>
+          <a class="small" href="privacy-policy.html#focus-meow">Privacy policy</a>
         </div>
       </article>
 
@@ -254,7 +260,7 @@
         <div class="app-actions">
           <a class="play" href="https://play.google.com/store/apps/details?id=com.horoscope.goddecisions" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
-          <a class="small" href="/DinoRexStudio/privacy-policy.html">Privacy policy</a>
+          <a class="small" href="privacy-policy.html#horoscopez">Privacy policy</a>
         </div>
       </article>
 
@@ -267,7 +273,7 @@
         <div class="app-actions">
           <a class="play" href="https://play.google.com/store/apps/details?id=com.nct.remotedetection" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.9 1.9 0 0 1-.6-1.4V3.2c0-.6.2-1 .6-1.4Zm11.6 8.8 2.8-2.8 3.5 2c1 .6 1 2 0 2.5l-3.5 2-2.8-2.9ZM4.9 1.1l11.8 6.8-2.5 2.5L4.9 1.1Zm0 21.8 9.3-9.3 2.5 2.5-11.8 6.8Z"/></svg>Google Play</a>
-          <a class="small" href="/DinoRexStudio/privacy-policy.html">Privacy policy</a>
+          <a class="small" href="privacy-policy.html#detectremote">Privacy policy</a>
         </div>
       </article>
     </div>
@@ -279,13 +285,13 @@
     <div class="panel">
       <div class="kicker">About</div>
       <h2>Small studio, real apps.</h2>
-      <p>Hi, I'm Nguyễn Công Trình, the independent Android developer behind DinoRex. I design, build and publish every app myself, from the first idea to updates on Google Play.</p>
-      <p>My work covers utility tools, productivity, entertainment and casual games. The goal is always the same: something clear, useful and easy to pick up, for people anywhere in the world.</p>
+      <p>DinoRex Studio is an independent Android studio based in Vietnam. We design, build and publish every app ourselves, from the first idea to regular updates on Google Play.</p>
+      <p>Our work covers utility tools, productivity, entertainment and casual games. The goal is always the same: something clear, useful and easy to pick up, for people anywhere in the world.</p>
     </div>
     <div class="values">
       <div class="value"><div class="ico">🧹</div><div><h4>Practical tools</h4><p>Apps that solve everyday phone problems: storage, focus and security.</p></div></div>
       <div class="value"><div class="ico">🎮</div><div><h4>Light, fun games</h4><p>Quick sessions that work offline and don't need a tutorial.</p></div></div>
-      <div class="value"><div class="ico">🔒</div><div><h4>Respect for your data</h4><p>Your photos and files stay on your device. Every app has a public privacy policy.</p></div></div>
+      <div class="value"><div class="ico">🔒</div><div><h4>Respect for your data</h4><p>The photos and files our apps work on are processed on your device and never uploaded. Ads and analytics are explained in our <a href="privacy-policy.html">Privacy Policy</a>.</p></div></div>
       <div class="value"><div class="ico">🌏</div><div><h4>Made for everyone</h4><p>Available worldwide and built to run smoothly on a wide range of Android phones.</p></div></div>
     </div>
   </div>
@@ -296,7 +302,7 @@
     <div class="contact">
       <div class="kicker">Contact</div>
       <h2>Questions, feedback or partnerships?</h2>
-      <p>For app support, bug reports, advertising or business enquiries, send an email. I usually reply within a couple of days.</p>
+      <p>For app support, bug reports, privacy requests, advertising or business enquiries, email DinoRex Studio. We usually reply within a couple of days.</p>
       <a class="btn btn-primary" href="mailto:congtrinh10061996@gmail.com">✉️ congtrinh10061996@gmail.com</a>
     </div>
   </div>
@@ -306,9 +312,9 @@
   <div class="wrap">
     <span>© <span id="y">2026</span> DinoRex Studio · Vietnam</span>
     <div class="links">
-      <a href="/DinoRexStudio/privacy-policy.html">Privacy Policy</a>
-      <a href="/DinoRexStudio/terms.html">Terms</a>
-      <a href="/app-ads.txt">app-ads.txt</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="app-ads.txt">app-ads.txt</a>
       <a href="https://play.google.com/store/apps/developer?id=DinoRex" target="_blank" rel="noopener">Google Play</a>
     </div>
   </div>
